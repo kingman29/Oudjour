@@ -1,0 +1,2023 @@
+{
+  "format": "oujour.official-update",
+  "code": "FP-2008-01",
+  "effective_from": "2008-01-01",
+  "source": "Décret présidentiel 07-304 (JO 61/2007)",
+  "point": "45",
+  "grid": [
+    {
+      "code": "1",
+      "group": "D",
+      "minimum": 200,
+      "echelons": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120
+      ]
+    },
+    {
+      "code": "2",
+      "group": "D",
+      "minimum": 219,
+      "echelons": [
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77,
+        88,
+        99,
+        110,
+        120,
+        131
+      ]
+    },
+    {
+      "code": "3",
+      "group": "D",
+      "minimum": 240,
+      "echelons": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108,
+        120,
+        132,
+        144
+      ]
+    },
+    {
+      "code": "4",
+      "group": "D",
+      "minimum": 263,
+      "echelons": [
+        13,
+        26,
+        39,
+        53,
+        66,
+        79,
+        92,
+        105,
+        118,
+        132,
+        145,
+        158
+      ]
+    },
+    {
+      "code": "5",
+      "group": "D",
+      "minimum": 288,
+      "echelons": [
+        14,
+        29,
+        43,
+        58,
+        72,
+        86,
+        101,
+        115,
+        130,
+        144,
+        158,
+        173
+      ]
+    },
+    {
+      "code": "6",
+      "group": "D",
+      "minimum": 315,
+      "echelons": [
+        16,
+        32,
+        47,
+        63,
+        79,
+        95,
+        110,
+        126,
+        142,
+        158,
+        173,
+        189
+      ]
+    },
+    {
+      "code": "7",
+      "group": "C",
+      "minimum": 348,
+      "echelons": [
+        17,
+        35,
+        52,
+        70,
+        87,
+        104,
+        122,
+        139,
+        157,
+        174,
+        191,
+        209
+      ]
+    },
+    {
+      "code": "8",
+      "group": "C",
+      "minimum": 379,
+      "echelons": [
+        19,
+        38,
+        57,
+        76,
+        95,
+        114,
+        133,
+        152,
+        171,
+        190,
+        208,
+        225
+      ]
+    },
+    {
+      "code": "9",
+      "group": "B",
+      "minimum": 418,
+      "echelons": [
+        21,
+        42,
+        63,
+        84,
+        105,
+        125,
+        146,
+        167,
+        188,
+        209,
+        230,
+        251
+      ]
+    },
+    {
+      "code": "10",
+      "group": "B",
+      "minimum": 453,
+      "echelons": [
+        23,
+        45,
+        68,
+        91,
+        113,
+        136,
+        159,
+        181,
+        204,
+        227,
+        249,
+        272
+      ]
+    },
+    {
+      "code": "11",
+      "group": "A",
+      "minimum": 498,
+      "echelons": [
+        25,
+        50,
+        75,
+        100,
+        125,
+        149,
+        174,
+        199,
+        224,
+        249,
+        274,
+        299
+      ]
+    },
+    {
+      "code": "12",
+      "group": "A",
+      "minimum": 537,
+      "echelons": [
+        27,
+        54,
+        81,
+        107,
+        134,
+        161,
+        188,
+        215,
+        242,
+        269,
+        295,
+        322
+      ]
+    },
+    {
+      "code": "13",
+      "group": "A",
+      "minimum": 578,
+      "echelons": [
+        29,
+        58,
+        87,
+        116,
+        145,
+        173,
+        202,
+        231,
+        260,
+        289,
+        318,
+        347
+      ]
+    },
+    {
+      "code": "14",
+      "group": "A",
+      "minimum": 621,
+      "echelons": [
+        31,
+        62,
+        93,
+        124,
+        155,
+        186,
+        217,
+        248,
+        279,
+        311,
+        342,
+        373
+      ]
+    },
+    {
+      "code": "15",
+      "group": "A",
+      "minimum": 666,
+      "echelons": [
+        33,
+        67,
+        100,
+        133,
+        167,
+        200,
+        233,
+        266,
+        300,
+        333,
+        366,
+        400
+      ]
+    },
+    {
+      "code": "16",
+      "group": "A",
+      "minimum": 713,
+      "echelons": [
+        36,
+        71,
+        107,
+        143,
+        178,
+        214,
+        250,
+        285,
+        321,
+        357,
+        392,
+        428
+      ]
+    },
+    {
+      "code": "17",
+      "group": "A",
+      "minimum": 762,
+      "echelons": [
+        38,
+        76,
+        114,
+        152,
+        191,
+        229,
+        267,
+        305,
+        343,
+        381,
+        419,
+        457
+      ]
+    },
+    {
+      "code": "HC1",
+      "group": "HC",
+      "minimum": 930,
+      "echelons": [
+        47,
+        93,
+        140,
+        186,
+        233,
+        279,
+        326,
+        372,
+        419,
+        465,
+        512,
+        558
+      ]
+    },
+    {
+      "code": "HC2",
+      "group": "HC",
+      "minimum": 990,
+      "echelons": [
+        50,
+        99,
+        149,
+        198,
+        248,
+        297,
+        347,
+        396,
+        446,
+        495,
+        545,
+        594
+      ]
+    },
+    {
+      "code": "HC3",
+      "group": "HC",
+      "minimum": 1055,
+      "echelons": [
+        53,
+        106,
+        158,
+        211,
+        264,
+        317,
+        369,
+        422,
+        475,
+        528,
+        580,
+        633
+      ]
+    },
+    {
+      "code": "HC4",
+      "group": "HC",
+      "minimum": 1125,
+      "echelons": [
+        56,
+        113,
+        169,
+        225,
+        281,
+        338,
+        394,
+        450,
+        506,
+        563,
+        619,
+        675
+      ]
+    },
+    {
+      "code": "HC5",
+      "group": "HC",
+      "minimum": 1200,
+      "echelons": [
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720
+      ]
+    },
+    {
+      "code": "HC6",
+      "group": "HC",
+      "minimum": 1280,
+      "echelons": [
+        64,
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768
+      ]
+    },
+    {
+      "code": "HC7",
+      "group": "HC",
+      "minimum": 1480,
+      "echelons": [
+        74,
+        148,
+        222,
+        296,
+        370,
+        444,
+        518,
+        592,
+        666,
+        740,
+        814,
+        888
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "grid": "FP_BONIF_POSTES",
+      "name_fr": "Bonification indiciaire, postes supérieurs",
+      "name_ar": "الزيادة الاستدلالية للمناصب العليا",
+      "point": "45",
+      "categories": [
+        {
+          "code": "N1",
+          "name_fr": "Niveau 1",
+          "name_ar": "المستوى 1"
+        },
+        {
+          "code": "N2",
+          "name_fr": "Niveau 2",
+          "name_ar": "المستوى 2"
+        },
+        {
+          "code": "N3",
+          "name_fr": "Niveau 3",
+          "name_ar": "المستوى 3"
+        },
+        {
+          "code": "N4",
+          "name_fr": "Niveau 4",
+          "name_ar": "المستوى 4"
+        },
+        {
+          "code": "N5",
+          "name_fr": "Niveau 5",
+          "name_ar": "المستوى 5"
+        },
+        {
+          "code": "N6",
+          "name_fr": "Niveau 6",
+          "name_ar": "المستوى 6"
+        },
+        {
+          "code": "N7",
+          "name_fr": "Niveau 7",
+          "name_ar": "المستوى 7"
+        },
+        {
+          "code": "N8",
+          "name_fr": "Niveau 8",
+          "name_ar": "المستوى 8"
+        },
+        {
+          "code": "N9",
+          "name_fr": "Niveau 9",
+          "name_ar": "المستوى 9"
+        },
+        {
+          "code": "N10",
+          "name_fr": "Niveau 10",
+          "name_ar": "المستوى 10"
+        },
+        {
+          "code": "N11",
+          "name_fr": "Niveau 11",
+          "name_ar": "المستوى 11"
+        },
+        {
+          "code": "N12",
+          "name_fr": "Niveau 12",
+          "name_ar": "المستوى 12"
+        },
+        {
+          "code": "N13",
+          "name_fr": "Niveau 13",
+          "name_ar": "المستوى 13"
+        },
+        {
+          "code": "N14",
+          "name_fr": "Niveau 14",
+          "name_ar": "المستوى 14"
+        }
+      ],
+      "cells": [
+        {
+          "category": "N1",
+          "value": 25
+        },
+        {
+          "category": "N2",
+          "value": 35
+        },
+        {
+          "category": "N3",
+          "value": 45
+        },
+        {
+          "category": "N4",
+          "value": 55
+        },
+        {
+          "category": "N5",
+          "value": 75
+        },
+        {
+          "category": "N6",
+          "value": 105
+        },
+        {
+          "category": "N7",
+          "value": 145
+        },
+        {
+          "category": "N8",
+          "value": 195
+        },
+        {
+          "category": "N9",
+          "value": 255
+        },
+        {
+          "category": "N10",
+          "value": 325
+        },
+        {
+          "category": "N11",
+          "value": 405
+        },
+        {
+          "category": "N12",
+          "value": 495
+        },
+        {
+          "category": "N13",
+          "value": 595
+        },
+        {
+          "category": "N14",
+          "value": 705
+        }
+      ]
+    },
+    {
+      "grid": "FP_BONIF_ETAB",
+      "name_fr": "Bonification indiciaire, établissements publics",
+      "name_ar": "الزيادة الاستدلالية للمؤسسات العمومية",
+      "point": "45",
+      "categories": [
+        {
+          "code": "A1/N",
+          "name_fr": "Catégorie A, section 1, niveau N",
+          "name_ar": "الصنف A، القسم 1، المستوى N"
+        },
+        {
+          "code": "A1/N'",
+          "name_fr": "Catégorie A, section 1, niveau N'",
+          "name_ar": "الصنف A، القسم 1، المستوى N'"
+        },
+        {
+          "code": "A1/N-1",
+          "name_fr": "Catégorie A, section 1, niveau N-1",
+          "name_ar": "الصنف A، القسم 1، المستوى N-1"
+        },
+        {
+          "code": "A1/N-2",
+          "name_fr": "Catégorie A, section 1, niveau N-2",
+          "name_ar": "الصنف A، القسم 1، المستوى N-2"
+        },
+        {
+          "code": "A1/N-3",
+          "name_fr": "Catégorie A, section 1, niveau N-3",
+          "name_ar": "الصنف A، القسم 1، المستوى N-3"
+        },
+        {
+          "code": "A2/N",
+          "name_fr": "Catégorie A, section 2, niveau N",
+          "name_ar": "الصنف A، القسم 2، المستوى N"
+        },
+        {
+          "code": "A2/N'",
+          "name_fr": "Catégorie A, section 2, niveau N'",
+          "name_ar": "الصنف A، القسم 2، المستوى N'"
+        },
+        {
+          "code": "A2/N-1",
+          "name_fr": "Catégorie A, section 2, niveau N-1",
+          "name_ar": "الصنف A، القسم 2، المستوى N-1"
+        },
+        {
+          "code": "A2/N-2",
+          "name_fr": "Catégorie A, section 2, niveau N-2",
+          "name_ar": "الصنف A، القسم 2، المستوى N-2"
+        },
+        {
+          "code": "A2/N-3",
+          "name_fr": "Catégorie A, section 2, niveau N-3",
+          "name_ar": "الصنف A، القسم 2، المستوى N-3"
+        },
+        {
+          "code": "A3/N",
+          "name_fr": "Catégorie A, section 3, niveau N",
+          "name_ar": "الصنف A، القسم 3، المستوى N"
+        },
+        {
+          "code": "A3/N'",
+          "name_fr": "Catégorie A, section 3, niveau N'",
+          "name_ar": "الصنف A، القسم 3، المستوى N'"
+        },
+        {
+          "code": "A3/N-1",
+          "name_fr": "Catégorie A, section 3, niveau N-1",
+          "name_ar": "الصنف A، القسم 3، المستوى N-1"
+        },
+        {
+          "code": "A3/N-2",
+          "name_fr": "Catégorie A, section 3, niveau N-2",
+          "name_ar": "الصنف A، القسم 3، المستوى N-2"
+        },
+        {
+          "code": "A3/N-3",
+          "name_fr": "Catégorie A, section 3, niveau N-3",
+          "name_ar": "الصنف A، القسم 3، المستوى N-3"
+        },
+        {
+          "code": "A4/N",
+          "name_fr": "Catégorie A, section 4, niveau N",
+          "name_ar": "الصنف A، القسم 4، المستوى N"
+        },
+        {
+          "code": "A4/N'",
+          "name_fr": "Catégorie A, section 4, niveau N'",
+          "name_ar": "الصنف A، القسم 4، المستوى N'"
+        },
+        {
+          "code": "A4/N-1",
+          "name_fr": "Catégorie A, section 4, niveau N-1",
+          "name_ar": "الصنف A، القسم 4، المستوى N-1"
+        },
+        {
+          "code": "A4/N-2",
+          "name_fr": "Catégorie A, section 4, niveau N-2",
+          "name_ar": "الصنف A، القسم 4، المستوى N-2"
+        },
+        {
+          "code": "A4/N-3",
+          "name_fr": "Catégorie A, section 4, niveau N-3",
+          "name_ar": "الصنف A، القسم 4، المستوى N-3"
+        },
+        {
+          "code": "B1/N",
+          "name_fr": "Catégorie B, section 1, niveau N",
+          "name_ar": "الصنف B، القسم 1، المستوى N"
+        },
+        {
+          "code": "B1/N'",
+          "name_fr": "Catégorie B, section 1, niveau N'",
+          "name_ar": "الصنف B، القسم 1، المستوى N'"
+        },
+        {
+          "code": "B1/N-1",
+          "name_fr": "Catégorie B, section 1, niveau N-1",
+          "name_ar": "الصنف B، القسم 1، المستوى N-1"
+        },
+        {
+          "code": "B1/N-2",
+          "name_fr": "Catégorie B, section 1, niveau N-2",
+          "name_ar": "الصنف B، القسم 1، المستوى N-2"
+        },
+        {
+          "code": "B2/N",
+          "name_fr": "Catégorie B, section 2, niveau N",
+          "name_ar": "الصنف B، القسم 2، المستوى N"
+        },
+        {
+          "code": "B2/N'",
+          "name_fr": "Catégorie B, section 2, niveau N'",
+          "name_ar": "الصنف B، القسم 2، المستوى N'"
+        },
+        {
+          "code": "B2/N-1",
+          "name_fr": "Catégorie B, section 2, niveau N-1",
+          "name_ar": "الصنف B، القسم 2، المستوى N-1"
+        },
+        {
+          "code": "B2/N-2",
+          "name_fr": "Catégorie B, section 2, niveau N-2",
+          "name_ar": "الصنف B، القسم 2، المستوى N-2"
+        },
+        {
+          "code": "B3/N",
+          "name_fr": "Catégorie B, section 3, niveau N",
+          "name_ar": "الصنف B، القسم 3، المستوى N"
+        },
+        {
+          "code": "B3/N'",
+          "name_fr": "Catégorie B, section 3, niveau N'",
+          "name_ar": "الصنف B، القسم 3، المستوى N'"
+        },
+        {
+          "code": "B3/N-1",
+          "name_fr": "Catégorie B, section 3, niveau N-1",
+          "name_ar": "الصنف B، القسم 3، المستوى N-1"
+        },
+        {
+          "code": "B3/N-2",
+          "name_fr": "Catégorie B, section 3, niveau N-2",
+          "name_ar": "الصنف B، القسم 3، المستوى N-2"
+        },
+        {
+          "code": "C1/N",
+          "name_fr": "Catégorie C, section 1, niveau N",
+          "name_ar": "الصنف C، القسم 1، المستوى N"
+        },
+        {
+          "code": "C1/N'",
+          "name_fr": "Catégorie C, section 1, niveau N'",
+          "name_ar": "الصنف C، القسم 1، المستوى N'"
+        },
+        {
+          "code": "C1/N-1",
+          "name_fr": "Catégorie C, section 1, niveau N-1",
+          "name_ar": "الصنف C، القسم 1، المستوى N-1"
+        },
+        {
+          "code": "C1/N-2",
+          "name_fr": "Catégorie C, section 1, niveau N-2",
+          "name_ar": "الصنف C، القسم 1، المستوى N-2"
+        },
+        {
+          "code": "C2/N",
+          "name_fr": "Catégorie C, section 2, niveau N",
+          "name_ar": "الصنف C، القسم 2، المستوى N"
+        },
+        {
+          "code": "C2/N'",
+          "name_fr": "Catégorie C, section 2, niveau N'",
+          "name_ar": "الصنف C، القسم 2، المستوى N'"
+        },
+        {
+          "code": "C2/N-1",
+          "name_fr": "Catégorie C, section 2, niveau N-1",
+          "name_ar": "الصنف C، القسم 2، المستوى N-1"
+        },
+        {
+          "code": "C2/N-2",
+          "name_fr": "Catégorie C, section 2, niveau N-2",
+          "name_ar": "الصنف C، القسم 2، المستوى N-2"
+        },
+        {
+          "code": "C3/N",
+          "name_fr": "Catégorie C, section 3, niveau N",
+          "name_ar": "الصنف C، القسم 3، المستوى N"
+        },
+        {
+          "code": "C3/N'",
+          "name_fr": "Catégorie C, section 3, niveau N'",
+          "name_ar": "الصنف C، القسم 3، المستوى N'"
+        },
+        {
+          "code": "C3/N-1",
+          "name_fr": "Catégorie C, section 3, niveau N-1",
+          "name_ar": "الصنف C، القسم 3، المستوى N-1"
+        },
+        {
+          "code": "C3/N-2",
+          "name_fr": "Catégorie C, section 3, niveau N-2",
+          "name_ar": "الصنف C، القسم 3، المستوى N-2"
+        }
+      ],
+      "cells": [
+        {
+          "category": "A1/N",
+          "value": 1200
+        },
+        {
+          "category": "A1/N'",
+          "value": 720
+        },
+        {
+          "category": "A1/N-1",
+          "value": 432
+        },
+        {
+          "category": "A1/N-2",
+          "value": 259
+        },
+        {
+          "category": "A1/N-3",
+          "value": 156
+        },
+        {
+          "category": "A2/N",
+          "value": 1008
+        },
+        {
+          "category": "A2/N'",
+          "value": 605
+        },
+        {
+          "category": "A2/N-1",
+          "value": 363
+        },
+        {
+          "category": "A2/N-2",
+          "value": 218
+        },
+        {
+          "category": "A2/N-3",
+          "value": 131
+        },
+        {
+          "category": "A3/N",
+          "value": 847
+        },
+        {
+          "category": "A3/N'",
+          "value": 508
+        },
+        {
+          "category": "A3/N-1",
+          "value": 305
+        },
+        {
+          "category": "A3/N-2",
+          "value": 183
+        },
+        {
+          "category": "A3/N-3",
+          "value": 110
+        },
+        {
+          "category": "A4/N",
+          "value": 711
+        },
+        {
+          "category": "A4/N'",
+          "value": 427
+        },
+        {
+          "category": "A4/N-1",
+          "value": 256
+        },
+        {
+          "category": "A4/N-2",
+          "value": 154
+        },
+        {
+          "category": "A4/N-3",
+          "value": 92
+        },
+        {
+          "category": "B1/N",
+          "value": 597
+        },
+        {
+          "category": "B1/N'",
+          "value": 358
+        },
+        {
+          "category": "B1/N-1",
+          "value": 215
+        },
+        {
+          "category": "B1/N-2",
+          "value": 129
+        },
+        {
+          "category": "B2/N",
+          "value": 502
+        },
+        {
+          "category": "B2/N'",
+          "value": 301
+        },
+        {
+          "category": "B2/N-1",
+          "value": 181
+        },
+        {
+          "category": "B2/N-2",
+          "value": 108
+        },
+        {
+          "category": "B3/N",
+          "value": 422
+        },
+        {
+          "category": "B3/N'",
+          "value": 253
+        },
+        {
+          "category": "B3/N-1",
+          "value": 152
+        },
+        {
+          "category": "B3/N-2",
+          "value": 91
+        },
+        {
+          "category": "C1/N",
+          "value": 354
+        },
+        {
+          "category": "C1/N'",
+          "value": 212
+        },
+        {
+          "category": "C1/N-1",
+          "value": 127
+        },
+        {
+          "category": "C1/N-2",
+          "value": 76
+        },
+        {
+          "category": "C2/N",
+          "value": 297
+        },
+        {
+          "category": "C2/N'",
+          "value": 178
+        },
+        {
+          "category": "C2/N-1",
+          "value": 107
+        },
+        {
+          "category": "C2/N-2",
+          "value": 64
+        },
+        {
+          "category": "C3/N",
+          "value": 250
+        },
+        {
+          "category": "C3/N'",
+          "value": 150
+        },
+        {
+          "category": "C3/N-1",
+          "value": 90
+        },
+        {
+          "category": "C3/N-2",
+          "value": 54
+        }
+      ]
+    },
+    {
+      "grid": "FP_FONCTIONS_SUP",
+      "name_fr": "Fonctions supérieures de l'État",
+      "name_ar": "الوظائف العليا في الدولة",
+      "echelon_years": true,
+      "categories": [
+        {
+          "code": "A1",
+          "name_fr": "Catégorie A, section 1",
+          "name_ar": "الصنف A، القسم 1"
+        },
+        {
+          "code": "A2",
+          "name_fr": "Catégorie A, section 2",
+          "name_ar": "الصنف A، القسم 2"
+        },
+        {
+          "code": "B1",
+          "name_fr": "Catégorie B, section 1",
+          "name_ar": "الصنف B، القسم 1"
+        },
+        {
+          "code": "B2",
+          "name_fr": "Catégorie B, section 2",
+          "name_ar": "الصنف B، القسم 2"
+        },
+        {
+          "code": "C1",
+          "name_fr": "Catégorie C, section 1",
+          "name_ar": "الصنف C، القسم 1"
+        },
+        {
+          "code": "C2",
+          "name_fr": "Catégorie C, section 2",
+          "name_ar": "الصنف C، القسم 2"
+        },
+        {
+          "code": "D1",
+          "name_fr": "Catégorie D, section 1",
+          "name_ar": "الصنف D، القسم 1"
+        },
+        {
+          "code": "D2",
+          "name_fr": "Catégorie D, section 2",
+          "name_ar": "الصنف D، القسم 2"
+        },
+        {
+          "code": "E1",
+          "name_fr": "Catégorie E, section 1",
+          "name_ar": "الصنف E، القسم 1"
+        },
+        {
+          "code": "E2",
+          "name_fr": "Catégorie E, section 2",
+          "name_ar": "الصنف E، القسم 2"
+        },
+        {
+          "code": "F1",
+          "name_fr": "Catégorie F, section 1",
+          "name_ar": "الصنف F، القسم 1"
+        },
+        {
+          "code": "F2",
+          "name_fr": "Catégorie F, section 2",
+          "name_ar": "الصنف F، القسم 2"
+        },
+        {
+          "code": "G",
+          "name_fr": "Catégorie G",
+          "name_ar": "الصنف G"
+        }
+      ],
+      "cells": [
+        {
+          "category": "A1",
+          "echelon": 1,
+          "value": 2900
+        },
+        {
+          "category": "A1",
+          "echelon": 3,
+          "value": 3045
+        },
+        {
+          "category": "A1",
+          "echelon": 5,
+          "value": 3190
+        },
+        {
+          "category": "A1",
+          "echelon": 7,
+          "value": 3335
+        },
+        {
+          "category": "A1",
+          "echelon": 9,
+          "value": 3480
+        },
+        {
+          "category": "A1",
+          "echelon": 11,
+          "value": 3625
+        },
+        {
+          "category": "A1",
+          "echelon": 13,
+          "value": 3770
+        },
+        {
+          "category": "A1",
+          "echelon": 15,
+          "value": 3915
+        },
+        {
+          "category": "A1",
+          "echelon": 17,
+          "value": 4060
+        },
+        {
+          "category": "A1",
+          "echelon": 19,
+          "value": 4205
+        },
+        {
+          "category": "A1",
+          "echelon": 21,
+          "value": 4350
+        },
+        {
+          "category": "A1",
+          "echelon": 23,
+          "value": 4495
+        },
+        {
+          "category": "A1",
+          "echelon": 25,
+          "value": 4640
+        },
+        {
+          "category": "A2",
+          "echelon": 1,
+          "value": 3050
+        },
+        {
+          "category": "A2",
+          "echelon": 3,
+          "value": 3203
+        },
+        {
+          "category": "A2",
+          "echelon": 5,
+          "value": 3355
+        },
+        {
+          "category": "A2",
+          "echelon": 7,
+          "value": 3508
+        },
+        {
+          "category": "A2",
+          "echelon": 9,
+          "value": 3660
+        },
+        {
+          "category": "A2",
+          "echelon": 11,
+          "value": 3813
+        },
+        {
+          "category": "A2",
+          "echelon": 13,
+          "value": 3965
+        },
+        {
+          "category": "A2",
+          "echelon": 15,
+          "value": 4118
+        },
+        {
+          "category": "A2",
+          "echelon": 17,
+          "value": 4270
+        },
+        {
+          "category": "A2",
+          "echelon": 19,
+          "value": 4423
+        },
+        {
+          "category": "A2",
+          "echelon": 21,
+          "value": 4575
+        },
+        {
+          "category": "A2",
+          "echelon": 23,
+          "value": 4728
+        },
+        {
+          "category": "A2",
+          "echelon": 25,
+          "value": 4880
+        },
+        {
+          "category": "B1",
+          "echelon": 1,
+          "value": 3200
+        },
+        {
+          "category": "B1",
+          "echelon": 3,
+          "value": 3360
+        },
+        {
+          "category": "B1",
+          "echelon": 5,
+          "value": 3520
+        },
+        {
+          "category": "B1",
+          "echelon": 7,
+          "value": 3680
+        },
+        {
+          "category": "B1",
+          "echelon": 9,
+          "value": 3840
+        },
+        {
+          "category": "B1",
+          "echelon": 11,
+          "value": 4000
+        },
+        {
+          "category": "B1",
+          "echelon": 13,
+          "value": 4160
+        },
+        {
+          "category": "B1",
+          "echelon": 15,
+          "value": 4320
+        },
+        {
+          "category": "B1",
+          "echelon": 17,
+          "value": 4480
+        },
+        {
+          "category": "B1",
+          "echelon": 19,
+          "value": 4640
+        },
+        {
+          "category": "B1",
+          "echelon": 21,
+          "value": 4800
+        },
+        {
+          "category": "B1",
+          "echelon": 23,
+          "value": 4960
+        },
+        {
+          "category": "B1",
+          "echelon": 25,
+          "value": 5120
+        },
+        {
+          "category": "B2",
+          "echelon": 1,
+          "value": 3350
+        },
+        {
+          "category": "B2",
+          "echelon": 3,
+          "value": 3518
+        },
+        {
+          "category": "B2",
+          "echelon": 5,
+          "value": 3685
+        },
+        {
+          "category": "B2",
+          "echelon": 7,
+          "value": 3853
+        },
+        {
+          "category": "B2",
+          "echelon": 9,
+          "value": 4020
+        },
+        {
+          "category": "B2",
+          "echelon": 11,
+          "value": 4188
+        },
+        {
+          "category": "B2",
+          "echelon": 13,
+          "value": 4355
+        },
+        {
+          "category": "B2",
+          "echelon": 15,
+          "value": 4523
+        },
+        {
+          "category": "B2",
+          "echelon": 17,
+          "value": 4690
+        },
+        {
+          "category": "B2",
+          "echelon": 19,
+          "value": 4858
+        },
+        {
+          "category": "B2",
+          "echelon": 21,
+          "value": 5025
+        },
+        {
+          "category": "B2",
+          "echelon": 23,
+          "value": 5193
+        },
+        {
+          "category": "B2",
+          "echelon": 25,
+          "value": 5360
+        },
+        {
+          "category": "C1",
+          "echelon": 1,
+          "value": 3500
+        },
+        {
+          "category": "C1",
+          "echelon": 3,
+          "value": 3675
+        },
+        {
+          "category": "C1",
+          "echelon": 5,
+          "value": 3850
+        },
+        {
+          "category": "C1",
+          "echelon": 7,
+          "value": 4025
+        },
+        {
+          "category": "C1",
+          "echelon": 9,
+          "value": 4200
+        },
+        {
+          "category": "C1",
+          "echelon": 11,
+          "value": 4375
+        },
+        {
+          "category": "C1",
+          "echelon": 13,
+          "value": 4550
+        },
+        {
+          "category": "C1",
+          "echelon": 15,
+          "value": 4725
+        },
+        {
+          "category": "C1",
+          "echelon": 17,
+          "value": 4900
+        },
+        {
+          "category": "C1",
+          "echelon": 19,
+          "value": 5075
+        },
+        {
+          "category": "C1",
+          "echelon": 21,
+          "value": 5250
+        },
+        {
+          "category": "C1",
+          "echelon": 23,
+          "value": 5425
+        },
+        {
+          "category": "C1",
+          "echelon": 25,
+          "value": 5600
+        },
+        {
+          "category": "C2",
+          "echelon": 1,
+          "value": 3650
+        },
+        {
+          "category": "C2",
+          "echelon": 3,
+          "value": 3833
+        },
+        {
+          "category": "C2",
+          "echelon": 5,
+          "value": 4015
+        },
+        {
+          "category": "C2",
+          "echelon": 7,
+          "value": 4198
+        },
+        {
+          "category": "C2",
+          "echelon": 9,
+          "value": 4380
+        },
+        {
+          "category": "C2",
+          "echelon": 11,
+          "value": 4563
+        },
+        {
+          "category": "C2",
+          "echelon": 13,
+          "value": 4745
+        },
+        {
+          "category": "C2",
+          "echelon": 15,
+          "value": 4928
+        },
+        {
+          "category": "C2",
+          "echelon": 17,
+          "value": 5110
+        },
+        {
+          "category": "C2",
+          "echelon": 19,
+          "value": 5293
+        },
+        {
+          "category": "C2",
+          "echelon": 21,
+          "value": 5475
+        },
+        {
+          "category": "C2",
+          "echelon": 23,
+          "value": 5658
+        },
+        {
+          "category": "C2",
+          "echelon": 25,
+          "value": 5840
+        },
+        {
+          "category": "D1",
+          "echelon": 1,
+          "value": 3800
+        },
+        {
+          "category": "D1",
+          "echelon": 3,
+          "value": 3990
+        },
+        {
+          "category": "D1",
+          "echelon": 5,
+          "value": 4180
+        },
+        {
+          "category": "D1",
+          "echelon": 7,
+          "value": 4370
+        },
+        {
+          "category": "D1",
+          "echelon": 9,
+          "value": 4560
+        },
+        {
+          "category": "D1",
+          "echelon": 11,
+          "value": 4750
+        },
+        {
+          "category": "D1",
+          "echelon": 13,
+          "value": 4940
+        },
+        {
+          "category": "D1",
+          "echelon": 15,
+          "value": 5130
+        },
+        {
+          "category": "D1",
+          "echelon": 17,
+          "value": 5320
+        },
+        {
+          "category": "D1",
+          "echelon": 19,
+          "value": 5510
+        },
+        {
+          "category": "D1",
+          "echelon": 21,
+          "value": 5700
+        },
+        {
+          "category": "D1",
+          "echelon": 23,
+          "value": 5890
+        },
+        {
+          "category": "D1",
+          "echelon": 25,
+          "value": 6080
+        },
+        {
+          "category": "D2",
+          "echelon": 1,
+          "value": 3950
+        },
+        {
+          "category": "D2",
+          "echelon": 3,
+          "value": 4148
+        },
+        {
+          "category": "D2",
+          "echelon": 5,
+          "value": 4345
+        },
+        {
+          "category": "D2",
+          "echelon": 7,
+          "value": 4543
+        },
+        {
+          "category": "D2",
+          "echelon": 9,
+          "value": 4740
+        },
+        {
+          "category": "D2",
+          "echelon": 11,
+          "value": 4938
+        },
+        {
+          "category": "D2",
+          "echelon": 13,
+          "value": 5135
+        },
+        {
+          "category": "D2",
+          "echelon": 15,
+          "value": 5333
+        },
+        {
+          "category": "D2",
+          "echelon": 17,
+          "value": 5530
+        },
+        {
+          "category": "D2",
+          "echelon": 19,
+          "value": 5728
+        },
+        {
+          "category": "D2",
+          "echelon": 21,
+          "value": 5925
+        },
+        {
+          "category": "D2",
+          "echelon": 23,
+          "value": 6123
+        },
+        {
+          "category": "D2",
+          "echelon": 25,
+          "value": 6320
+        },
+        {
+          "category": "E1",
+          "echelon": 1,
+          "value": 4100
+        },
+        {
+          "category": "E1",
+          "echelon": 3,
+          "value": 4305
+        },
+        {
+          "category": "E1",
+          "echelon": 5,
+          "value": 4510
+        },
+        {
+          "category": "E1",
+          "echelon": 7,
+          "value": 4715
+        },
+        {
+          "category": "E1",
+          "echelon": 9,
+          "value": 4920
+        },
+        {
+          "category": "E1",
+          "echelon": 11,
+          "value": 5125
+        },
+        {
+          "category": "E1",
+          "echelon": 13,
+          "value": 5330
+        },
+        {
+          "category": "E1",
+          "echelon": 15,
+          "value": 5535
+        },
+        {
+          "category": "E1",
+          "echelon": 17,
+          "value": 5740
+        },
+        {
+          "category": "E1",
+          "echelon": 19,
+          "value": 5945
+        },
+        {
+          "category": "E1",
+          "echelon": 21,
+          "value": 6150
+        },
+        {
+          "category": "E1",
+          "echelon": 23,
+          "value": 6355
+        },
+        {
+          "category": "E1",
+          "echelon": 25,
+          "value": 6560
+        },
+        {
+          "category": "E2",
+          "echelon": 1,
+          "value": 4250
+        },
+        {
+          "category": "E2",
+          "echelon": 3,
+          "value": 4463
+        },
+        {
+          "category": "E2",
+          "echelon": 5,
+          "value": 4675
+        },
+        {
+          "category": "E2",
+          "echelon": 7,
+          "value": 4888
+        },
+        {
+          "category": "E2",
+          "echelon": 9,
+          "value": 5100
+        },
+        {
+          "category": "E2",
+          "echelon": 11,
+          "value": 5313
+        },
+        {
+          "category": "E2",
+          "echelon": 13,
+          "value": 5525
+        },
+        {
+          "category": "E2",
+          "echelon": 15,
+          "value": 5738
+        },
+        {
+          "category": "E2",
+          "echelon": 17,
+          "value": 5950
+        },
+        {
+          "category": "E2",
+          "echelon": 19,
+          "value": 6163
+        },
+        {
+          "category": "E2",
+          "echelon": 21,
+          "value": 6375
+        },
+        {
+          "category": "E2",
+          "echelon": 23,
+          "value": 6588
+        },
+        {
+          "category": "E2",
+          "echelon": 25,
+          "value": 6800
+        },
+        {
+          "category": "F1",
+          "echelon": 1,
+          "value": 4400
+        },
+        {
+          "category": "F1",
+          "echelon": 3,
+          "value": 4620
+        },
+        {
+          "category": "F1",
+          "echelon": 5,
+          "value": 4840
+        },
+        {
+          "category": "F1",
+          "echelon": 7,
+          "value": 5060
+        },
+        {
+          "category": "F1",
+          "echelon": 9,
+          "value": 5280
+        },
+        {
+          "category": "F1",
+          "echelon": 11,
+          "value": 5500
+        },
+        {
+          "category": "F1",
+          "echelon": 13,
+          "value": 5720
+        },
+        {
+          "category": "F1",
+          "echelon": 15,
+          "value": 5940
+        },
+        {
+          "category": "F1",
+          "echelon": 17,
+          "value": 6160
+        },
+        {
+          "category": "F1",
+          "echelon": 19,
+          "value": 6380
+        },
+        {
+          "category": "F1",
+          "echelon": 21,
+          "value": 6600
+        },
+        {
+          "category": "F1",
+          "echelon": 23,
+          "value": 6820
+        },
+        {
+          "category": "F1",
+          "echelon": 25,
+          "value": 7040
+        },
+        {
+          "category": "F2",
+          "echelon": 1,
+          "value": 4550
+        },
+        {
+          "category": "F2",
+          "echelon": 3,
+          "value": 4778
+        },
+        {
+          "category": "F2",
+          "echelon": 5,
+          "value": 5005
+        },
+        {
+          "category": "F2",
+          "echelon": 7,
+          "value": 5233
+        },
+        {
+          "category": "F2",
+          "echelon": 9,
+          "value": 5460
+        },
+        {
+          "category": "F2",
+          "echelon": 11,
+          "value": 5688
+        },
+        {
+          "category": "F2",
+          "echelon": 13,
+          "value": 5915
+        },
+        {
+          "category": "F2",
+          "echelon": 15,
+          "value": 6143
+        },
+        {
+          "category": "F2",
+          "echelon": 17,
+          "value": 6370
+        },
+        {
+          "category": "F2",
+          "echelon": 19,
+          "value": 6598
+        },
+        {
+          "category": "F2",
+          "echelon": 21,
+          "value": 6825
+        },
+        {
+          "category": "F2",
+          "echelon": 23,
+          "value": 7053
+        },
+        {
+          "category": "F2",
+          "echelon": 25,
+          "value": 7280
+        },
+        {
+          "category": "G",
+          "echelon": 1,
+          "value": 4700
+        },
+        {
+          "category": "G",
+          "echelon": 3,
+          "value": 4935
+        },
+        {
+          "category": "G",
+          "echelon": 5,
+          "value": 5170
+        },
+        {
+          "category": "G",
+          "echelon": 7,
+          "value": 5405
+        },
+        {
+          "category": "G",
+          "echelon": 9,
+          "value": 5640
+        },
+        {
+          "category": "G",
+          "echelon": 11,
+          "value": 5875
+        },
+        {
+          "category": "G",
+          "echelon": 13,
+          "value": 6110
+        },
+        {
+          "category": "G",
+          "echelon": 15,
+          "value": 6345
+        },
+        {
+          "category": "G",
+          "echelon": 17,
+          "value": 6580
+        },
+        {
+          "category": "G",
+          "echelon": 19,
+          "value": 6815
+        },
+        {
+          "category": "G",
+          "echelon": 21,
+          "value": 7050
+        },
+        {
+          "category": "G",
+          "echelon": 23,
+          "value": 7285
+        },
+        {
+          "category": "G",
+          "echelon": 25,
+          "value": 7520
+        }
+      ]
+    },
+    {
+      "grid": "FP_CONTRACTUELS",
+      "name_fr": "Agents contractuels",
+      "name_ar": "الأعوان المتعاقدون",
+      "point": "45",
+      "categories": [
+        {
+          "code": "1",
+          "name_fr": "1 : Ouvrier professionnel 1, agent de service 1, gardien",
+          "name_ar": "1: عامل مهني 1، عون خدمة 1، حارس"
+        },
+        {
+          "code": "2",
+          "name_fr": "2 : Conducteur d'automobile 1",
+          "name_ar": "2: سائق سيارة 1"
+        },
+        {
+          "code": "3",
+          "name_fr": "3 : Ouvrier professionnel 2, conducteur 2, agent de service 2",
+          "name_ar": "3: عامل مهني 2، سائق 2، عون خدمة 2"
+        },
+        {
+          "code": "4",
+          "name_fr": "4 : Conducteur 3, chef de parc",
+          "name_ar": "4: سائق 3، رئيس حظيرة"
+        },
+        {
+          "code": "5",
+          "name_fr": "5 : Ouvrier professionnel 3, agent de service 3, agent de prévention 1",
+          "name_ar": "5: عامل مهني 3، عون خدمة 3، عون وقاية 1"
+        },
+        {
+          "code": "6",
+          "name_fr": "6 : Ouvrier professionnel 4",
+          "name_ar": "6: عامل مهني 4"
+        },
+        {
+          "code": "7",
+          "name_fr": "7 : Agent de prévention 2",
+          "name_ar": "7: عون وقاية 2"
+        }
+      ],
+      "cells": [
+        {
+          "category": "1",
+          "value": 200
+        },
+        {
+          "category": "2",
+          "value": 219
+        },
+        {
+          "category": "3",
+          "value": 240
+        },
+        {
+          "category": "4",
+          "value": 263
+        },
+        {
+          "category": "5",
+          "value": 288
+        },
+        {
+          "category": "6",
+          "value": 315
+        },
+        {
+          "category": "7",
+          "value": 348
+        }
+      ]
+    }
+  ],
+  "representation_rates": {
+    "A1": "40",
+    "A2": "40",
+    "B1": "45",
+    "B2": "45",
+    "C1": "45",
+    "C2": "45",
+    "D1": "50",
+    "D2": "50",
+    "E1": "50",
+    "E2": "55",
+    "F1": "55",
+    "F2": "55",
+    "G": "55"
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "signer": "OujourApp",
+    "signed_at": "2026-11-06",
+    "value": "36cdb2559feb1cbdb2cdd03c243bb07c4dcd589e1a9baf7e6ba635f91dddb9e11ed9c83778ff3568a8b0c67ac6a7575313b7e6c6e34446e50f2d41e1fbf3d703"
+  }
+}
